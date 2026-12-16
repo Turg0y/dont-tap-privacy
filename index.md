@@ -42,4 +42,4 @@ Gizlilik politikası hakkında sorularınız için Ölmez Studio ile iletişime 
 
 **Geliştirici:** Ölmez Studio  
 **Uygulama:** Don't Tap / Dokunma  
-**E-posta:** [Buraya iletişim e-posta adresini ekle]
+**E-posta:** gagarapower55@gmail.com
